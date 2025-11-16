@@ -1,0 +1,851 @@
+{
+  "forms": [
+    {
+      "id": "form-001",
+      "name": "Customer Feedback Survey",
+      "description": "Gather feedback from customers about their experience",
+      "createdAt": "2024-01-15",
+      "status": "active",
+      "analytics": {
+        "totalViews": 2847,
+        "totalSubmissions": 1923,
+        "completionRate": 67.5,
+        "avgTimeToComplete": 4.2,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 145 },
+          { "date": "2024-11-02", "views": 162 },
+          { "date": "2024-11-03", "views": 178 },
+          { "date": "2024-11-04", "views": 156 },
+          { "date": "2024-11-05", "views": 189 },
+          { "date": "2024-11-06", "views": 201 },
+          { "date": "2024-11-07", "views": 175 },
+          { "date": "2024-11-08", "views": 192 },
+          { "date": "2024-11-09", "views": 203 },
+          { "date": "2024-11-10", "views": 218 },
+          { "date": "2024-11-11", "views": 195 },
+          { "date": "2024-11-12", "views": 207 },
+          { "date": "2024-11-13", "views": 189 },
+          { "date": "2024-11-14", "views": 198 },
+          { "date": "2024-11-15", "views": 240 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 98 },
+          { "date": "2024-11-02", "submissions": 109 },
+          { "date": "2024-11-03", "submissions": 120 },
+          { "date": "2024-11-04", "submissions": 105 },
+          { "date": "2024-11-05", "submissions": 128 },
+          { "date": "2024-11-06", "submissions": 136 },
+          { "date": "2024-11-07", "submissions": 118 },
+          { "date": "2024-11-08", "submissions": 130 },
+          { "date": "2024-11-09", "submissions": 137 },
+          { "date": "2024-11-10", "submissions": 147 },
+          { "date": "2024-11-11", "submissions": 132 },
+          { "date": "2024-11-12", "submissions": 140 },
+          { "date": "2024-11-13", "submissions": 128 },
+          { "date": "2024-11-14", "submissions": 135 },
+          { "date": "2024-11-15", "submissions": 162 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 856 },
+          { "device": "Mobile", "count": 742 },
+          { "device": "Tablet", "count": 325 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 1645 },
+          { "status": "Partially Completed", "count": 278 }
+        ]
+      }
+    },
+    {
+      "id": "form-002",
+      "name": "Product Registration",
+      "description": "Register purchased products for warranty and support",
+      "createdAt": "2024-02-10",
+      "status": "active",
+      "analytics": {
+        "totalViews": 1523,
+        "totalSubmissions": 1248,
+        "completionRate": 81.9,
+        "avgTimeToComplete": 6.8,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 82 },
+          { "date": "2024-11-02", "views": 91 },
+          { "date": "2024-11-03", "views": 78 },
+          { "date": "2024-11-04", "views": 85 },
+          { "date": "2024-11-05", "views": 94 },
+          { "date": "2024-11-06", "views": 88 },
+          { "date": "2024-11-07", "views": 92 },
+          { "date": "2024-11-08", "views": 96 },
+          { "date": "2024-11-09", "views": 103 },
+          { "date": "2024-11-10", "views": 89 },
+          { "date": "2024-11-11", "views": 97 },
+          { "date": "2024-11-12", "views": 105 },
+          { "date": "2024-11-13", "views": 87 },
+          { "date": "2024-11-14", "views": 93 },
+          { "date": "2024-11-15", "views": 163 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 67 },
+          { "date": "2024-11-02", "submissions": 75 },
+          { "date": "2024-11-03", "submissions": 64 },
+          { "date": "2024-11-04", "submissions": 70 },
+          { "date": "2024-11-05", "submissions": 77 },
+          { "date": "2024-11-06", "submissions": 72 },
+          { "date": "2024-11-07", "submissions": 75 },
+          { "date": "2024-11-08", "submissions": 79 },
+          { "date": "2024-11-09", "submissions": 84 },
+          { "date": "2024-11-10", "submissions": 73 },
+          { "date": "2024-11-11", "submissions": 79 },
+          { "date": "2024-11-12", "submissions": 86 },
+          { "date": "2024-11-13", "submissions": 71 },
+          { "date": "2024-11-14", "submissions": 76 },
+          { "date": "2024-11-15", "submissions": 141 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 623 },
+          { "device": "Mobile", "count": 468 },
+          { "device": "Tablet", "count": 157 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 1187 },
+          { "status": "Partially Completed", "count": 61 }
+        ]
+      }
+    },
+    {
+      "id": "form-003",
+      "name": "Event Registration",
+      "description": "Register for upcoming events and conferences",
+      "createdAt": "2024-03-05",
+      "status": "active",
+      "analytics": {
+        "totalViews": 3421,
+        "totalSubmissions": 2105,
+        "completionRate": 61.5,
+        "avgTimeToComplete": 3.5,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 198 },
+          { "date": "2024-11-02", "views": 215 },
+          { "date": "2024-11-03", "views": 228 },
+          { "date": "2024-11-04", "views": 204 },
+          { "date": "2024-11-05", "views": 237 },
+          { "date": "2024-11-06", "views": 251 },
+          { "date": "2024-11-07", "views": 223 },
+          { "date": "2024-11-08", "views": 242 },
+          { "date": "2024-11-09", "views": 256 },
+          { "date": "2024-11-10", "views": 271 },
+          { "date": "2024-11-11", "views": 245 },
+          { "date": "2024-11-12", "views": 259 },
+          { "date": "2024-11-13", "views": 232 },
+          { "date": "2024-11-14", "views": 248 },
+          { "date": "2024-11-15", "views": 318 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 122 },
+          { "date": "2024-11-02", "submissions": 132 },
+          { "date": "2024-11-03", "submissions": 140 },
+          { "date": "2024-11-04", "submissions": 125 },
+          { "date": "2024-11-05", "submissions": 146 },
+          { "date": "2024-11-06", "submissions": 154 },
+          { "date": "2024-11-07", "submissions": 137 },
+          { "date": "2024-11-08", "submissions": 149 },
+          { "date": "2024-11-09", "submissions": 158 },
+          { "date": "2024-11-10", "submissions": 167 },
+          { "date": "2024-11-11", "submissions": 151 },
+          { "date": "2024-11-12", "submissions": 159 },
+          { "date": "2024-11-13", "submissions": 143 },
+          { "date": "2024-11-14", "submissions": 152 },
+          { "date": "2024-11-15", "submissions": 230 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 987 },
+          { "device": "Mobile", "count": 892 },
+          { "device": "Tablet", "count": 226 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 1856 },
+          { "status": "Partially Completed", "count": 249 }
+        ]
+      }
+    },
+    {
+      "id": "form-004",
+      "name": "Contact Us Form",
+      "description": "General contact and inquiry form",
+      "createdAt": "2024-01-20",
+      "status": "active",
+      "analytics": {
+        "totalViews": 1892,
+        "totalSubmissions": 923,
+        "completionRate": 48.8,
+        "avgTimeToComplete": 2.1,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 112 },
+          { "date": "2024-11-02", "views": 124 },
+          { "date": "2024-11-03", "views": 108 },
+          { "date": "2024-11-04", "views": 115 },
+          { "date": "2024-11-05", "views": 128 },
+          { "date": "2024-11-06", "views": 121 },
+          { "date": "2024-11-07", "views": 119 },
+          { "date": "2024-11-08", "views": 125 },
+          { "date": "2024-11-09", "views": 132 },
+          { "date": "2024-11-10", "views": 118 },
+          { "date": "2024-11-11", "views": 126 },
+          { "date": "2024-11-12", "views": 135 },
+          { "date": "2024-11-13", "views": 117 },
+          { "date": "2024-11-14", "views": 123 },
+          { "date": "2024-11-15", "views": 189 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 55 },
+          { "date": "2024-11-02", "submissions": 61 },
+          { "date": "2024-11-03", "submissions": 53 },
+          { "date": "2024-11-04", "submissions": 56 },
+          { "date": "2024-11-05", "submissions": 62 },
+          { "date": "2024-11-06", "submissions": 59 },
+          { "date": "2024-11-07", "submissions": 58 },
+          { "date": "2024-11-08", "submissions": 61 },
+          { "date": "2024-11-09", "submissions": 64 },
+          { "date": "2024-11-10", "submissions": 58 },
+          { "date": "2024-11-11", "submissions": 62 },
+          { "date": "2024-11-12", "submissions": 66 },
+          { "date": "2024-11-13", "submissions": 57 },
+          { "date": "2024-11-14", "submissions": 60 },
+          { "date": "2024-11-15", "submissions": 92 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 412 },
+          { "device": "Mobile", "count": 387 },
+          { "device": "Tablet", "count": 124 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 823 },
+          { "status": "Partially Completed", "count": 100 }
+        ]
+      }
+    },
+    {
+      "id": "form-005",
+      "name": "Newsletter Signup",
+      "description": "Subscribe to our newsletter for updates",
+      "createdAt": "2024-01-08",
+      "status": "active",
+      "analytics": {
+        "totalViews": 5647,
+        "totalSubmissions": 4872,
+        "completionRate": 86.3,
+        "avgTimeToComplete": 1.2,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 342 },
+          { "date": "2024-11-02", "views": 368 },
+          { "date": "2024-11-03", "views": 385 },
+          { "date": "2024-11-04", "views": 356 },
+          { "date": "2024-11-05", "views": 391 },
+          { "date": "2024-11-06", "views": 412 },
+          { "date": "2024-11-07", "views": 378 },
+          { "date": "2024-11-08", "views": 402 },
+          { "date": "2024-11-09", "views": 425 },
+          { "date": "2024-11-10", "views": 445 },
+          { "date": "2024-11-11", "views": 389 },
+          { "date": "2024-11-12", "views": 418 },
+          { "date": "2024-11-13", "views": 367 },
+          { "date": "2024-11-14", "views": 395 },
+          { "date": "2024-11-15", "views": 503 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 295 },
+          { "date": "2024-11-02", "submissions": 318 },
+          { "date": "2024-11-03", "submissions": 332 },
+          { "date": "2024-11-04", "submissions": 307 },
+          { "date": "2024-11-05", "submissions": 337 },
+          { "date": "2024-11-06", "submissions": 356 },
+          { "date": "2024-11-07", "submissions": 326 },
+          { "date": "2024-11-08", "submissions": 347 },
+          { "date": "2024-11-09", "submissions": 367 },
+          { "date": "2024-11-10", "submissions": 384 },
+          { "date": "2024-11-11", "submissions": 336 },
+          { "date": "2024-11-12", "submissions": 361 },
+          { "date": "2024-11-13", "submissions": 317 },
+          { "date": "2024-11-14", "submissions": 341 },
+          { "date": "2024-11-15", "submissions": 435 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 2123 },
+          { "device": "Mobile", "count": 2134 },
+          { "device": "Tablet", "count": 615 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 4701 },
+          { "status": "Partially Completed", "count": 171 }
+        ]
+      }
+    },
+    {
+      "id": "form-006",
+      "name": "Job Application Form",
+      "description": "Submit job applications for open positions",
+      "createdAt": "2024-04-12",
+      "status": "active",
+      "analytics": {
+        "totalViews": 2187,
+        "totalSubmissions": 1456,
+        "completionRate": 66.6,
+        "avgTimeToComplete": 12.5,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 126 },
+          { "date": "2024-11-02", "views": 138 },
+          { "date": "2024-11-03", "views": 145 },
+          { "date": "2024-11-04", "views": 132 },
+          { "date": "2024-11-05", "views": 151 },
+          { "date": "2024-11-06", "views": 142 },
+          { "date": "2024-11-07", "views": 136 },
+          { "date": "2024-11-08", "views": 144 },
+          { "date": "2024-11-09", "views": 152 },
+          { "date": "2024-11-10", "views": 148 },
+          { "date": "2024-11-11", "views": 139 },
+          { "date": "2024-11-12", "views": 147 },
+          { "date": "2024-11-13", "views": 135 },
+          { "date": "2024-11-14", "views": 141 },
+          { "date": "2024-11-15", "views": 221 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 84 },
+          { "date": "2024-11-02", "submissions": 92 },
+          { "date": "2024-11-03", "submissions": 97 },
+          { "date": "2024-11-04", "submissions": 88 },
+          { "date": "2024-11-05", "submissions": 101 },
+          { "date": "2024-11-06", "submissions": 95 },
+          { "date": "2024-11-07", "submissions": 91 },
+          { "date": "2024-11-08", "submissions": 96 },
+          { "date": "2024-11-09", "submissions": 101 },
+          { "date": "2024-11-10", "submissions": 99 },
+          { "date": "2024-11-11", "submissions": 93 },
+          { "date": "2024-11-12", "submissions": 98 },
+          { "date": "2024-11-13", "submissions": 90 },
+          { "date": "2024-11-14", "submissions": 94 },
+          { "date": "2024-11-15", "submissions": 137 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 876 },
+          { "device": "Mobile", "count": 412 },
+          { "device": "Tablet", "count": 168 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 1342 },
+          { "status": "Partially Completed", "count": 114 }
+        ]
+      }
+    },
+    {
+      "id": "form-007",
+      "name": "Support Ticket",
+      "description": "Create support tickets for technical issues",
+      "createdAt": "2024-02-25",
+      "status": "active",
+      "analytics": {
+        "totalViews": 1432,
+        "totalSubmissions": 1187,
+        "completionRate": 82.9,
+        "avgTimeToComplete": 5.3,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 87 },
+          { "date": "2024-11-02", "views": 92 },
+          { "date": "2024-11-03", "views": 95 },
+          { "date": "2024-11-04", "views": 89 },
+          { "date": "2024-11-05", "views": 94 },
+          { "date": "2024-11-06", "views": 97 },
+          { "date": "2024-11-07", "views": 91 },
+          { "date": "2024-11-08", "views": 96 },
+          { "date": "2024-11-09", "views": 99 },
+          { "date": "2024-11-10", "views": 93 },
+          { "date": "2024-11-11", "views": 98 },
+          { "date": "2024-11-12", "views": 101 },
+          { "date": "2024-11-13", "views": 88 },
+          { "date": "2024-11-14", "views": 94 },
+          { "date": "2024-11-15", "views": 117 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 72 },
+          { "date": "2024-11-02", "submissions": 76 },
+          { "date": "2024-11-03", "submissions": 79 },
+          { "date": "2024-11-04", "submissions": 74 },
+          { "date": "2024-11-05", "submissions": 78 },
+          { "date": "2024-11-06", "submissions": 80 },
+          { "date": "2024-11-07", "submissions": 75 },
+          { "date": "2024-11-08", "submissions": 80 },
+          { "date": "2024-11-09", "submissions": 82 },
+          { "date": "2024-11-10", "submissions": 77 },
+          { "date": "2024-11-11", "submissions": 81 },
+          { "date": "2024-11-12", "submissions": 84 },
+          { "date": "2024-11-13", "submissions": 73 },
+          { "date": "2024-11-14", "submissions": 78 },
+          { "date": "2024-11-15", "submissions": 98 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 634 },
+          { "device": "Mobile", "count": 387 },
+          { "device": "Tablet", "count": 166 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 1123 },
+          { "status": "Partially Completed", "count": 64 }
+        ]
+      }
+    },
+    {
+      "id": "form-008",
+      "name": "Order Feedback",
+      "description": "Feedback form after order completion",
+      "createdAt": "2024-03-18",
+      "status": "active",
+      "analytics": {
+        "totalViews": 3241,
+        "totalSubmissions": 2567,
+        "completionRate": 79.2,
+        "avgTimeToComplete": 2.8,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 198 },
+          { "date": "2024-11-02", "views": 215 },
+          { "date": "2024-11-03", "views": 228 },
+          { "date": "2024-11-04", "views": 204 },
+          { "date": "2024-11-05", "views": 237 },
+          { "date": "2024-11-06", "views": 251 },
+          { "date": "2024-11-07", "views": 223 },
+          { "date": "2024-11-08", "views": 242 },
+          { "date": "2024-11-09", "views": 256 },
+          { "date": "2024-11-10", "views": 271 },
+          { "date": "2024-11-11", "views": 245 },
+          { "date": "2024-11-12", "views": 259 },
+          { "date": "2024-11-13", "views": 232 },
+          { "date": "2024-11-14", "views": 248 },
+          { "date": "2024-11-15", "views": 333 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 157 },
+          { "date": "2024-11-02", "submissions": 170 },
+          { "date": "2024-11-03", "submissions": 181 },
+          { "date": "2024-11-04", "submissions": 162 },
+          { "date": "2024-11-05", "submissions": 188 },
+          { "date": "2024-11-06", "submissions": 199 },
+          { "date": "2024-11-07", "submissions": 177 },
+          { "date": "2024-11-08", "submissions": 192 },
+          { "date": "2024-11-09", "submissions": 203 },
+          { "date": "2024-11-10", "submissions": 215 },
+          { "date": "2024-11-11", "submissions": 194 },
+          { "date": "2024-11-12", "submissions": 205 },
+          { "date": "2024-11-13", "submissions": 184 },
+          { "date": "2024-11-14", "submissions": 196 },
+          { "date": "2024-11-15", "submissions": 244 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 1345 },
+          { "device": "Mobile", "count": 987 },
+          { "device": "Tablet", "count": 235 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 2434 },
+          { "status": "Partially Completed", "count": 133 }
+        ]
+      }
+    },
+    {
+      "id": "form-009",
+      "name": "Employee Survey",
+      "description": "Internal employee satisfaction survey",
+      "createdAt": "2024-05-01",
+      "status": "active",
+      "analytics": {
+        "totalViews": 678,
+        "totalSubmissions": 623,
+        "completionRate": 91.9,
+        "avgTimeToComplete": 8.5,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 42 },
+          { "date": "2024-11-02", "views": 45 },
+          { "date": "2024-11-03", "views": 48 },
+          { "date": "2024-11-04", "views": 44 },
+          { "date": "2024-11-05", "views": 47 },
+          { "date": "2024-11-06", "views": 46 },
+          { "date": "2024-11-07", "views": 43 },
+          { "date": "2024-11-08", "views": 49 },
+          { "date": "2024-11-09", "views": 51 },
+          { "date": "2024-11-10", "views": 45 },
+          { "date": "2024-11-11", "views": 48 },
+          { "date": "2024-11-12", "views": 52 },
+          { "date": "2024-11-13", "views": 41 },
+          { "date": "2024-11-14", "views": 47 },
+          { "date": "2024-11-15", "views": 39 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 39 },
+          { "date": "2024-11-02", "submissions": 41 },
+          { "date": "2024-11-03", "submissions": 44 },
+          { "date": "2024-11-04", "submissions": 40 },
+          { "date": "2024-11-05", "submissions": 43 },
+          { "date": "2024-11-06", "submissions": 42 },
+          { "date": "2024-11-07", "submissions": 39 },
+          { "date": "2024-11-08", "submissions": 45 },
+          { "date": "2024-11-09", "submissions": 47 },
+          { "date": "2024-11-10", "submissions": 41 },
+          { "date": "2024-11-11", "submissions": 44 },
+          { "date": "2024-11-12", "submissions": 48 },
+          { "date": "2024-11-13", "submissions": 38 },
+          { "date": "2024-11-14", "submissions": 43 },
+          { "date": "2024-11-15", "submissions": 38 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 512 },
+          { "device": "Mobile", "count": 78 },
+          { "device": "Tablet", "count": 33 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 612 },
+          { "status": "Partially Completed", "count": 11 }
+        ]
+      }
+    },
+    {
+      "id": "form-010",
+      "name": "Customer Onboarding",
+      "description": "Onboarding form for new customers",
+      "createdAt": "2024-04-22",
+      "status": "active",
+      "analytics": {
+        "totalViews": 2145,
+        "totalSubmissions": 1876,
+        "completionRate": 87.5,
+        "avgTimeToComplete": 7.2,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 132 },
+          { "date": "2024-11-02", "views": 145 },
+          { "date": "2024-11-03", "views": 152 },
+          { "date": "2024-11-04", "views": 138 },
+          { "date": "2024-11-05", "views": 161 },
+          { "date": "2024-11-06", "views": 148 },
+          { "date": "2024-11-07", "views": 142 },
+          { "date": "2024-11-08", "views": 154 },
+          { "date": "2024-11-09", "views": 162 },
+          { "date": "2024-11-10", "views": 158 },
+          { "date": "2024-11-11", "views": 147 },
+          { "date": "2024-11-12", "views": 156 },
+          { "date": "2024-11-13", "views": 141 },
+          { "date": "2024-11-14", "views": 149 },
+          { "date": "2024-11-15", "views": 220 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 115 },
+          { "date": "2024-11-02", "submissions": 127 },
+          { "date": "2024-11-03", "submissions": 133 },
+          { "date": "2024-11-04", "submissions": 121 },
+          { "date": "2024-11-05", "submissions": 141 },
+          { "date": "2024-11-06", "submissions": 130 },
+          { "date": "2024-11-07", "submissions": 124 },
+          { "date": "2024-11-08", "submissions": 135 },
+          { "date": "2024-11-09", "submissions": 142 },
+          { "date": "2024-11-10", "submissions": 138 },
+          { "date": "2024-11-11", "submissions": 129 },
+          { "date": "2024-11-12", "submissions": 137 },
+          { "date": "2024-11-13", "submissions": 123 },
+          { "date": "2024-11-14", "submissions": 130 },
+          { "date": "2024-11-15", "submissions": 192 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 1123 },
+          { "device": "Mobile", "count": 598 },
+          { "device": "Tablet", "count": 155 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 1789 },
+          { "status": "Partially Completed", "count": 87 }
+        ]
+      }
+    },
+    {
+      "id": "form-011",
+      "name": "Beta Testing Signup",
+      "description": "Sign up for beta testing program",
+      "createdAt": "2024-06-10",
+      "status": "inactive",
+      "analytics": {
+        "totalViews": 892,
+        "totalSubmissions": 734,
+        "completionRate": 82.3,
+        "avgTimeToComplete": 1.8,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 0 },
+          { "date": "2024-11-02", "views": 0 },
+          { "date": "2024-11-03", "views": 0 },
+          { "date": "2024-11-04", "views": 0 },
+          { "date": "2024-11-05", "views": 0 },
+          { "date": "2024-11-06", "views": 0 },
+          { "date": "2024-11-07", "views": 0 },
+          { "date": "2024-11-08", "views": 0 },
+          { "date": "2024-11-09", "views": 0 },
+          { "date": "2024-11-10", "views": 0 },
+          { "date": "2024-11-11", "views": 0 },
+          { "date": "2024-11-12", "views": 0 },
+          { "date": "2024-11-13", "views": 0 },
+          { "date": "2024-11-14", "views": 0 },
+          { "date": "2024-11-15", "views": 0 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 0 },
+          { "date": "2024-11-02", "submissions": 0 },
+          { "date": "2024-11-03", "submissions": 0 },
+          { "date": "2024-11-04", "submissions": 0 },
+          { "date": "2024-11-05", "submissions": 0 },
+          { "date": "2024-11-06", "submissions": 0 },
+          { "date": "2024-11-07", "submissions": 0 },
+          { "date": "2024-11-08", "submissions": 0 },
+          { "date": "2024-11-09", "submissions": 0 },
+          { "date": "2024-11-10", "submissions": 0 },
+          { "date": "2024-11-11", "submissions": 0 },
+          { "date": "2024-11-12", "submissions": 0 },
+          { "date": "2024-11-13", "submissions": 0 },
+          { "date": "2024-11-14", "submissions": 0 },
+          { "date": "2024-11-15", "submissions": 0 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 412 },
+          { "device": "Mobile", "count": 256 },
+          { "device": "Tablet", "count": 66 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 712 },
+          { "status": "Partially Completed", "count": 22 }
+        ]
+      }
+    },
+    {
+      "id": "form-012",
+      "name": "Webinar Registration",
+      "description": "Register for upcoming webinars",
+      "createdAt": "2024-05-15",
+      "status": "active",
+      "analytics": {
+        "totalViews": 1234,
+        "totalSubmissions": 987,
+        "completionRate": 80.0,
+        "avgTimeToComplete": 2.5,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 75 },
+          { "date": "2024-11-02", "views": 82 },
+          { "date": "2024-11-03", "views": 88 },
+          { "date": "2024-11-04", "views": 79 },
+          { "date": "2024-11-05", "views": 91 },
+          { "date": "2024-11-06", "views": 85 },
+          { "date": "2024-11-07", "views": 81 },
+          { "date": "2024-11-08", "views": 87 },
+          { "date": "2024-11-09", "views": 93 },
+          { "date": "2024-11-10", "views": 89 },
+          { "date": "2024-11-11", "views": 84 },
+          { "date": "2024-11-12", "views": 90 },
+          { "date": "2024-11-13", "views": 78 },
+          { "date": "2024-11-14", "views": 86 },
+          { "date": "2024-11-15", "views": 126 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 60 },
+          { "date": "2024-11-02", "submissions": 66 },
+          { "date": "2024-11-03", "submissions": 70 },
+          { "date": "2024-11-04", "submissions": 63 },
+          { "date": "2024-11-05", "submissions": 73 },
+          { "date": "2024-11-06", "submissions": 68 },
+          { "date": "2024-11-07", "submissions": 65 },
+          { "date": "2024-11-08", "submissions": 70 },
+          { "date": "2024-11-09", "submissions": 74 },
+          { "date": "2024-11-10", "submissions": 71 },
+          { "date": "2024-11-11", "submissions": 67 },
+          { "date": "2024-11-12", "submissions": 72 },
+          { "date": "2024-11-13", "submissions": 62 },
+          { "date": "2024-11-14", "submissions": 69 },
+          { "date": "2024-11-15", "submissions": 103 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 567 },
+          { "device": "Mobile", "count": 312 },
+          { "device": "Tablet", "count": 108 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 923 },
+          { "status": "Partially Completed", "count": 64 }
+        ]
+      }
+    },
+    {
+      "id": "form-013",
+      "name": "Feature Request",
+      "description": "Submit feature requests for product improvements",
+      "createdAt": "2024-03-28",
+      "status": "active",
+      "analytics": {
+        "totalViews": 1567,
+        "totalSubmissions": 892,
+        "completionRate": 56.9,
+        "avgTimeToComplete": 4.7,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 94 },
+          { "date": "2024-11-02", "views": 102 },
+          { "date": "2024-11-03", "views": 108 },
+          { "date": "2024-11-04", "views": 97 },
+          { "date": "2024-11-05", "views": 112 },
+          { "date": "2024-11-06", "views": 105 },
+          { "date": "2024-11-07", "views": 99 },
+          { "date": "2024-11-08", "views": 107 },
+          { "date": "2024-11-09", "views": 114 },
+          { "date": "2024-11-10", "views": 109 },
+          { "date": "2024-11-11", "views": 103 },
+          { "date": "2024-11-12", "views": 111 },
+          { "date": "2024-11-13", "views": 96 },
+          { "date": "2024-11-14", "views": 104 },
+          { "date": "2024-11-15", "views": 105 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 53 },
+          { "date": "2024-11-02", "submissions": 58 },
+          { "date": "2024-11-03", "submissions": 61 },
+          { "date": "2024-11-04", "submissions": 55 },
+          { "date": "2024-11-05", "submissions": 64 },
+          { "date": "2024-11-06", "submissions": 60 },
+          { "date": "2024-11-07", "submissions": 56 },
+          { "date": "2024-11-08", "submissions": 61 },
+          { "date": "2024-11-09", "submissions": 65 },
+          { "date": "2024-11-10", "submissions": 62 },
+          { "date": "2024-11-11", "submissions": 59 },
+          { "date": "2024-11-12", "submissions": 63 },
+          { "date": "2024-11-13", "submissions": 55 },
+          { "date": "2024-11-14", "submissions": 59 },
+          { "date": "2024-11-15", "submissions": 61 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 634 },
+          { "device": "Mobile", "count": 189 },
+          { "device": "Tablet", "count": 69 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 812 },
+          { "status": "Partially Completed", "count": 80 }
+        ]
+      }
+    },
+    {
+      "id": "form-014",
+      "name": "Partner Application",
+      "description": "Application form for partnership programs",
+      "createdAt": "2024-04-08",
+      "status": "active",
+      "analytics": {
+        "totalViews": 456,
+        "totalSubmissions": 378,
+        "completionRate": 82.9,
+        "avgTimeToComplete": 15.3,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 28 },
+          { "date": "2024-11-02", "views": 31 },
+          { "date": "2024-11-03", "views": 33 },
+          { "date": "2024-11-04", "views": 29 },
+          { "date": "2024-11-05", "views": 34 },
+          { "date": "2024-11-06", "views": 32 },
+          { "date": "2024-11-07", "views": 30 },
+          { "date": "2024-11-08", "views": 33 },
+          { "date": "2024-11-09", "views": 35 },
+          { "date": "2024-11-10", "views": 33 },
+          { "date": "2024-11-11", "views": 31 },
+          { "date": "2024-11-12", "views": 34 },
+          { "date": "2024-11-13", "views": 28 },
+          { "date": "2024-11-14", "views": 32 },
+          { "date": "2024-11-15", "views": 43 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 23 },
+          { "date": "2024-11-02", "submissions": 26 },
+          { "date": "2024-11-03", "submissions": 27 },
+          { "date": "2024-11-04", "submissions": 24 },
+          { "date": "2024-11-05", "submissions": 28 },
+          { "date": "2024-11-06", "submissions": 27 },
+          { "date": "2024-11-07", "submissions": 25 },
+          { "date": "2024-11-08", "submissions": 27 },
+          { "date": "2024-11-09", "submissions": 29 },
+          { "date": "2024-11-10", "submissions": 27 },
+          { "date": "2024-11-11", "submissions": 26 },
+          { "date": "2024-11-12", "submissions": 28 },
+          { "date": "2024-11-13", "submissions": 23 },
+          { "date": "2024-11-14", "submissions": 26 },
+          { "date": "2024-11-15", "submissions": 36 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 298 },
+          { "device": "Mobile", "count": 56 },
+          { "device": "Tablet", "count": 24 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 356 },
+          { "status": "Partially Completed", "count": 22 }
+        ]
+      }
+    },
+    {
+      "id": "form-015",
+      "name": "Training Course Enrollment",
+      "description": "Enroll in online training courses",
+      "createdAt": "2024-06-05",
+      "status": "active",
+      "analytics": {
+        "totalViews": 2789,
+        "totalSubmissions": 2341,
+        "completionRate": 83.9,
+        "avgTimeToComplete": 5.6,
+        "viewsByDate": [
+          { "date": "2024-11-01", "views": 168 },
+          { "date": "2024-11-02", "views": 182 },
+          { "date": "2024-11-03", "views": 195 },
+          { "date": "2024-11-04", "views": 174 },
+          { "date": "2024-11-05", "views": 202 },
+          { "date": "2024-11-06", "views": 189 },
+          { "date": "2024-11-07", "views": 178 },
+          { "date": "2024-11-08", "views": 193 },
+          { "date": "2024-11-09", "views": 207 },
+          { "date": "2024-11-10", "views": 198 },
+          { "date": "2024-11-11", "views": 186 },
+          { "date": "2024-11-12", "views": 201 },
+          { "date": "2024-11-13", "views": 172 },
+          { "date": "2024-11-14", "views": 187 },
+          { "date": "2024-11-15", "views": 258 }
+        ],
+        "submissionsByDate": [
+          { "date": "2024-11-01", "submissions": 141 },
+          { "date": "2024-11-02", "submissions": 153 },
+          { "date": "2024-11-03", "submissions": 164 },
+          { "date": "2024-11-04", "submissions": 146 },
+          { "date": "2024-11-05", "submissions": 170 },
+          { "date": "2024-11-06", "submissions": 159 },
+          { "date": "2024-11-07", "submissions": 149 },
+          { "date": "2024-11-08", "submissions": 162 },
+          { "date": "2024-11-09", "submissions": 174 },
+          { "date": "2024-11-10", "submissions": 166 },
+          { "date": "2024-11-11", "submissions": 156 },
+          { "date": "2024-11-12", "submissions": 169 },
+          { "date": "2024-11-13", "submissions": 144 },
+          { "date": "2024-11-14", "submissions": 157 },
+          { "date": "2024-11-15", "submissions": 217 }
+        ],
+        "submissionsByDevice": [
+          { "device": "Desktop", "count": 1245 },
+          { "device": "Mobile", "count": 823 },
+          { "device": "Tablet", "count": 273 }
+        ],
+        "submissionsByStatus": [
+          { "status": "Completed", "count": 2213 },
+          { "status": "Partially Completed", "count": 128 }
+        ]
+      }
+    }
+  ],
+  "overallStats": {
+    "totalForms": 15,
+    "totalViews": 32687,
+    "totalSubmissions": 23454,
+    "avgCompletionRate": 71.7
+  }
+}
+
